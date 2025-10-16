@@ -1,0 +1,271 @@
+header{
+    display:flex;
+  
+ }
+    body {
+      background-color: lightgray; 
+  background: 
+    linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), 
+    url("fondo\ 2.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+
+  h1 {
+  font-family: "Russo one", sans-serif;
+  color: rgb(4, 1, 1);
+  text-align: center;
+  font-size: 50px;
+}
+
+
+    }
+.fondo {
+    background:rgba(160, 160, 198, 0.313);
+    color:white;
+ }
+ .titulo {
+  text-align: center; 
+  
+}
+
+ .links{
+
+    color:white;
+ }
+ 
+ .form { 
+   display: flex;
+   flex-direction: column;
+   width: 400px;
+    
+ }
+ 
+
+.galeria {
+  display: flex;          /* coloca las imágenes en fila */
+  justify-content: center; /* centra horizontalmente */
+  gap: 20px;              /* espacio entre las imágenes */
+}
+
+.galeria img {
+  width: 400px;           /* tamaño igual para todas */
+  height: auto;           /* mantiene proporción */
+  border-radius: 10px;    /* esquinas redondeadas (opcional) */
+}
+
+
+
+ .menu {
+  background-color: #4c4cd6;
+  list-style: none;        /* saca los puntos */
+  padding: 2;
+  margin: 0;
+  display: flex;           /* coloca los <li> en fila */
+  gap: 50px;               /* espacio entre los elementos */
+}
+
+.menu li a {
+  text-decoration: none;   /* saca el subrayado */
+  color: black;            /* podés cambiar el color */
+  font-weight: bold;       /* opcional, para que resalte */
+}
+
+/* Estilos generales */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Barra de navegación */
+.menu {
+ 
+  padding: 15px 0;              /* Espaciado vertical */
+
+  list-style: none;              /* Sin viñetas */
+  display: flex;                 /* Poner elementos en fila */
+  justify-content: center;       /* Centrar en el ancho de la página */
+  gap: 300px;                     /* Espacio entre cada opción */
+  margin: 0;
+  padding: 0;
+  text-decoration: none;         /* Quita el subrayado */
+  color: white;                  /* Texto blanco */
+  font-size: 18px;
+  font-weight: bold;
+  transition: color 0.3s;        /* Animación al pasar el mouse */
+}
+
+/* Efecto hover */
+.menu a:hover {
+  color: #00bfff;                /* Azul celeste al pasar el mouse */
+}
+
+
+
+
+.video {
+  width: 250px;
+  height: 350px;
+  float: left;
+  display: flex;
+  justify-content: flex-start; /* Alinea a la izquierda */
+  margin-left: 20px; /* opcional, separa un poco del borde */
+  display: block;
+  margin-left: 0;
+  margin-right: auto;
+}
+ .descripcion {
+color: rgb(39, 35, 35);
+  font-size: 20px; /* podés probar con 18px, 24px, etc. */
+
+
+}
+
+p {
+  font-family: "Open Sans", sans-serif;
+  font-size: 17px;
+  color: #050101;
+  line-height: 1.7;
+}
+
+
+
+.productos {
+  text-align: center;           /* centra el texto */
+  margin: 50px auto;            /* separa del resto del contenido */
+}
+
+.productos h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+.producto {
+  display: inline-block;       
+  background-color: #f5f5f5;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  width: 220px;
+  margin: 15px;
+  padding: 15px;
+  text-align: center;
+}
+
+.producto img {
+  width: 50%;                  
+  border-radius: 8px;
+}
+
+.precio {
+  color: #00704A;               /* verde tipo montaña 💚 */
+  font-weight: bold;
+  font-size: 18px;
+  margin-top: 10px;
+}
+
+.producto img {
+  width: 50%;
+  height: 150px;        
+  object-fit: cover;    
+  border-radius: 10px;
+  margin-bottom: 5px;
+  background-color: #eee;
+}
+
+footer {
+  background-color: #23046a;
+  color: white;
+  text-align: center;
+ 
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;    /* centra horizontalmente */
+  justify-content: center;/* centra verticalmente si tiene altura fija */
+  min-height: 70vh;       /* ocupa 70% de la altura de la pantalla */
+;
+
+  display: flex;
+  flex-direction: column;
+  width: 300px;           /* ancho fijo del formulario */
+  background-color: #f4f4f4;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+
+  margin-top: 10px;
+  text-align: left;
+
+
+
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+
+  margin-top: 15px;
+  background-color: #060606;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+
+}
+
+.redes {
+  margin-top: 10px;
+  text-align: center;
+
+}
+
+.icono {
+  color: white;
+  font-size: 24px;
+  margin: 0 10px;
+  transition: transform 0.3s, color 0.3s;
+}
+
+.icono:hover {
+  color: #00b894; /* cambia el color al pasar el mouse */
+  transform: scale(1.2);
+}
+
+/* ----- Estilos generales del footer ----- */
+footer {
+  background-color: #222;
+  color: white;
+  padding: 40px 0;
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+
+.footer-contenedor {
+  display: flex;
+  flex-direction: column;   /* coloca los elementos uno debajo del otro */
+  align-items: center;      /* centra horizontalmente todo el contenido */
+  justify-content: center;  /* centra verticalmente (si el footer es alto) */
+  gap: 40px;                /* espacio entre mapa y redes */
+}
+
+
+.footer-mapa, .footer-redes {
+  display: flex;
+  flex-direction: column;
+  align-items: center;      /* centra mapa y texto */
+  justify-content: center;
+}
+
+
+
+
+
+
+
+
+
+
+
